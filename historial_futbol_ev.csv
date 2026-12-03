@@ -99,15 +99,6 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2026-11-29_Celta Vigo_Villarreal,🇪🇸 LaLiga,29/11 12:30,Celta Vigo,Villarreal,37.5,28.3,34.2,,Local,2.7,,1.25,,Local,2.72,Unibet (NL),0.0
 2026-11-29_Real Sociedad_Sevilla,🇪🇸 LaLiga,29/11 15:00,Real Sociedad,Sevilla,45.3,26.9,27.8,,Empate,3.75,,0.85,,Local,2.25,Coolbet,0.0
 2026-11-30_Espanyol_Getafe,🇪🇸 LaLiga,30/11 15:00,Espanyol,Getafe,46.3,30.5,23.2,,Visita,4.4,,2.22,,Local,2.2,Betfair,0.33
-2026-12-08_Viking FK_Feyenoord,🇪🇺 UEFA Champions League,08/12 12:45,Viking FK,Feyenoord,35.4,24.4,40.2,,Empate,4.2,,2.44,,Visita,2.54,Betfair,0.38
-2026-12-08_Villarreal_Sabah FK,🇪🇺 UEFA Champions League,08/12 12:45,Villarreal,Sabah FK,79.4,12.4,8.2,,Visita,14.5,,18.7,,Local,1.28,Betsson Perú,0.69
-2026-12-08_AEK Athens_Galatasaray,🇪🇺 UEFA Champions League,08/12 15:00,AEK Athens,Galatasaray,37.0,26.8,36.2,,Empate,3.9,,4.64,,Local,2.76,Betfair,0.8
-2026-12-08_AS Roma_Sporting Lisbon,🇪🇺 UEFA Champions League,08/12 15:00,AS Roma,Sporting Lisbon,60.0,21.2,18.9,,Empate,4.7,,-0.53,,Local,1.7,Betfair,0.0
-2026-12-08_Aston Villa_Paris Saint Germain,🇪🇺 UEFA Champions League,08/12 15:00,Aston Villa,Paris Saint Germain,26.0,23.0,51.0,,Local,3.94,,2.46,,Visita,2.0,1xBet,0.42
-2026-12-08_Barcelona_Manchester City,🇪🇺 UEFA Champions League,08/12 15:00,Barcelona,Manchester City,55.4,19.9,24.7,,Empate,5.1,,1.61,,Local,1.84,Betfair,0.2
-2026-12-08_Bayern Munich_Slavia Praha,🇪🇺 UEFA Champions League,08/12 15:00,Bayern Munich,Slavia Praha,80.8,11.6,7.6,,Visita,16.0,,21.86,,Local,1.26,Nordic Bet,0.73
-2026-12-08_Napoli_Club Brugge,🇪🇺 UEFA Champions League,08/12 15:00,Napoli,Club Brugge,53.3,22.5,24.2,,Visita,4.25,,3.0,,Local,1.91,Unibet (NL),0.46
-2026-12-08_Manchester United_RB Leipzig,🇪🇺 UEFA Champions League,08/12 15:00,Manchester United,RB Leipzig,48.8,22.1,29.1,,Visita,3.7,,7.55,,Local,2.09,Unibet (SE),1.4
 2026-12-02_Real Sociedad_Real Madrid,🇪🇸 LaLiga,02/12 13:00,Real Sociedad,Real Madrid,14.5,16.9,68.6,,Local,7.0,,1.61,,Visita,1.49,Betfair,0.13
 2026-12-02_Barcelona_Atlético Madrid,🇪🇸 LaLiga,02/12 15:30,Barcelona,Atlético Madrid,68.9,16.7,14.4,,Visita,7.2,,3.33,,Local,1.48,Betfair,0.27
 2026-12-04_Alavés_Espanyol,🇪🇸 LaLiga,04/12 15:00,Alavés,Espanyol,47.9,28.4,23.8,,Visita,4.3,,2.19,,Local,2.13,Betfair,0.33
@@ -120,3 +111,21 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2026-12-06_Getafe_Valencia,🇪🇸 LaLiga,06/12 12:30,Getafe,Valencia,37.7,32.5,29.8,,Empate,3.16,,2.71,,Local,2.71,1xBet,0.63
 2026-12-06_Atlético Madrid_Real Betis,🇪🇸 LaLiga,06/12 15:00,Atlético Madrid,Real Betis,59.3,21.6,19.1,,Empate,4.6,,-0.52,,Local,1.72,Betfair,0.0
 2026-12-07_Sevilla_Málaga,🇪🇸 LaLiga,07/12 15:00,Sevilla,Málaga,66.4,20.7,12.9,,Visita,8.2,,5.84,,Local,1.54,Betfair,0.41
+2026-12-08_Viking FK_Feyenoord,🇪🇺 UEFA Champions League,08/12 12:45,Viking FK,Feyenoord,36.7,24.7,38.6,,Empate,4.1,,1.13,,Visita,2.64,Unibet (SE),0.0
+2026-12-08_Villarreal_Sabah FK,🇪🇺 UEFA Champions League,08/12 12:45,Villarreal,Sabah FK,79.9,11.9,8.2,,Visita,14.5,,18.84,,Local,1.28,Betsson Perú,0.7
+2026-12-08_AEK Athens_Galatasaray,🇪🇺 UEFA Champions League,08/12 15:00,AEK Athens,Galatasaray,37.3,26.1,36.6,,Empate,3.88,,1.25,,Local,2.73,1xBet,0.0
+2026-12-08_AS Roma_Sporting Lisbon,🇪🇺 UEFA Champions League,08/12 15:00,AS Roma,Sporting Lisbon,59.6,21.4,19.0,,Empate,4.7,,0.6,,Local,1.71,Betfair,0.0
+2026-12-08_Aston Villa_Paris Saint Germain,🇪🇺 UEFA Champions League,08/12 15:00,Aston Villa,Paris Saint Germain,26.0,22.8,51.2,,Local,4.0,,3.95,,Visita,1.99,Unibet (NL),0.66
+2026-12-08_Barcelona_Manchester City,🇪🇺 UEFA Champions League,08/12 15:00,Barcelona,Manchester City,52.8,21.0,26.3,,Visita,4.0,,5.0,,Local,1.93,Unibet (NL),0.83
+2026-12-08_Bayern Munich_Slavia Praha,🇪🇺 UEFA Champions League,08/12 15:00,Bayern Munich,Slavia Praha,81.7,11.4,6.9,,Visita,18.5,,26.84,,Local,1.25,Nordic Bet,0.77
+2026-12-08_Napoli_Club Brugge,🇪🇺 UEFA Champions League,08/12 15:00,Napoli,Club Brugge,53.9,22.3,23.8,,Visita,4.25,,1.28,,Local,1.89,Unibet (NL),0.0
+2026-12-08_Manchester United_RB Leipzig,🇪🇺 UEFA Champions League,08/12 15:00,Manchester United,RB Leipzig,48.7,22.5,28.8,,Visita,3.68,,5.89,,Local,2.09,1xBet,1.1
+2026-12-09_Real Betis_Como,🇪🇺 UEFA Champions League,09/12 12:45,Real Betis,Como,36.1,25.0,38.9,,Empate,4.0,,0.04,,Visita,2.62,Unibet (SE),0.0
+2026-12-09_ŠK Slovan Bratislava_Shakhtar Donetsk,🇪🇺 UEFA Champions League,09/12 12:45,ŠK Slovan Bratislava,Shakhtar Donetsk,19.9,23.4,56.8,,Empate,4.5,,5.11,,Visita,1.8,Betfair,0.73
+2026-12-09_Arsenal_Real Madrid,🇪🇺 UEFA Champions League,09/12 15:00,Arsenal,Real Madrid,43.9,22.8,33.3,,Visita,3.1,,3.13,,Local,2.32,Unibet (NL),0.75
+2026-12-09_PSV Eindhoven_Atlético Madrid,🇪🇺 UEFA Champions League,09/12 15:00,PSV Eindhoven,Atlético Madrid,29.0,22.7,48.3,,Local,3.57,,3.43,,Visita,2.11,1xBet,0.67
+2026-12-09_RC Lens_Bodø/Glimt,🇪🇺 UEFA Champions League,09/12 15:00,RC Lens,Bodø/Glimt,43.6,24.2,32.1,,Local,2.32,,1.21,,Local,2.34,Unibet (NL),0.0
+2026-12-09_Borussia Dortmund_Inter Milan,🇪🇺 UEFA Champions League,09/12 15:00,Borussia Dortmund,Inter Milan,37.0,25.4,37.6,,Empate,4.0,,1.61,,Visita,2.71,Unibet (NL),0.27
+2026-12-09_LASK_Fenerbahce,🇪🇺 UEFA Champions League,09/12 15:00,LASK,Fenerbahce,34.3,26.2,39.5,,Empate,3.95,,3.42,,Visita,2.58,Unibet (NL),0.58
+2026-12-09_VfB Stuttgart_Lille,🇪🇺 UEFA Champions League,09/12 15:00,VfB Stuttgart,Lille,55.5,22.3,22.2,,Empate,4.5,,0.33,,Local,1.84,Unibet (NL),0.0
+2026-12-09_Liverpool_Porto,🇪🇺 UEFA Champions League,09/12 15:00,Liverpool,Porto,63.5,20.2,16.3,,Visita,6.5,,6.27,,Local,1.61,Nordic Bet,0.57
