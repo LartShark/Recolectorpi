@@ -133,19 +133,27 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2026-12-12_Levante_Alavés,🇪🇸 LaLiga,12/12 08:00,Levante,Alavés,34.5,28.2,37.3,,Visita,2.68,,0.01,,Visita,2.73,1xBet,0.0
 2026-12-12_Villarreal_Rayo Vallecano,🇪🇸 LaLiga,12/12 10:15,Villarreal,Rayo Vallecano,60.0,21.8,18.2,,Local,1.71,,2.6,,Local,1.7,1xBet,1.83
 2026-12-12_Málaga_Barcelona,🇪🇸 LaLiga,12/12 12:30,Málaga,Barcelona,5.8,8.4,85.8,,Local,22.0,,27.6,,Visita,1.19,Betfair,0.66
-2026-12-12_Real Betis_Real Racing Club de Santander,🇪🇸 LaLiga,12/12 15:00,Real Betis,Real Racing Club de Santander,64.5,18.5,16.9,,Visita,6.4,,8.35,,Local,1.58,Unibet (NL),0.77
-2026-12-13_Atlético Madrid_Valencia,🇪🇸 LaLiga,13/12 08:00,Atlético Madrid,Valencia,72.4,17.2,10.4,,Visita,10.6,,10.52,,Local,1.41,1xBet,0.55
-2026-12-13_Deportivo La Coruña_Athletic Bilbao,🇪🇸 LaLiga,13/12 10:15,Deportivo La Coruña,Athletic Bilbao,28.7,27.1,44.2,,Local,3.55,,1.75,,Visita,2.31,Betfair,0.34
-2026-12-13_Real Sociedad_Getafe,🇪🇸 LaLiga,13/12 12:30,Real Sociedad,Getafe,61.5,22.3,16.2,,Visita,6.4,,3.48,,Local,1.66,Betfair,0.32
-2026-12-13_Real Madrid_CA Osasuna,🇪🇸 LaLiga,13/12 15:00,Real Madrid,CA Osasuna,85.9,8.9,5.2,,Visita,24.0,,25.26,,Local,1.19,Betfair,0.55
-2026-12-14_Espanyol_Celta Vigo,🇪🇸 LaLiga,14/12 15:00,Espanyol,Celta Vigo,36.3,30.6,33.0,,Empate,3.38,,3.52,,Local,2.81,1xBet,0.74
 2026-12-12_Fulham_Brentford,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,12/12 10:00,Fulham,Brentford,29.8,27.2,43.1,,Visita,2.33,,0.33,,Visita,2.37,Unibet (SE),0.0
 2026-12-12_Ipswich Town_Newcastle United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,12/12 10:00,Ipswich Town,Newcastle United,25.7,27.4,46.9,,Empate,3.75,,2.59,,Visita,2.17,Unibet (NL),0.47
 2026-12-12_Liverpool_Leeds United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,12/12 10:00,Liverpool,Leeds United,48.2,26.1,25.8,,Visita,4.19,,7.96,,Local,2.12,BetAnything,1.25
 2026-12-12_Manchester City_Chelsea,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,12/12 12:30,Manchester City,Chelsea,59.0,21.2,19.8,,Visita,5.28,,4.71,,Local,1.73,1xBet,0.55
-2026-12-13_Arsenal_Bournemouth,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 09:00,Arsenal,Bournemouth,59.2,23.5,17.3,,Visita,6.0,,3.56,,Local,1.72,Betfair,0.36
-2026-12-13_Brighton and Hove Albion_Everton,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 09:00,Brighton and Hove Albion,Everton,56.8,23.3,19.9,,Visita,5.1,,1.38,,Local,1.8,Betfair,0.0
-2026-12-13_Sunderland_Nottingham Forest,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 09:00,Sunderland,Nottingham Forest,25.1,30.7,44.2,,Visita,2.45,,8.31,,Visita,2.31,BetAnything,2.87
-2026-12-13_Coventry City_Aston Villa,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 11:30,Coventry City,Aston Villa,24.1,27.8,48.1,,Empate,3.8,,5.75,,Visita,2.12,Unibet (NL),1.03
-2026-12-13_Crystal Palace_Manchester United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 14:00,Crystal Palace,Manchester United,31.1,24.8,44.0,,Local,3.29,,2.42,,Visita,2.32,BetAnything,0.53
-2026-12-14_Hull City_Tottenham Hotspur,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,14/12 15:00,Hull City,Tottenham Hotspur,20.9,25.9,53.2,,Empate,3.95,,2.31,,Visita,1.92,Betfair,0.39
+2026-12-12_Real Betis_Real Racing Club de Santander,🇪🇸 LaLiga,12/12 15:00,Real Betis,Real Racing Club de Santander,67.0,18.2,14.8,,Visita,7.0,,3.57,,Local,1.52,Betfair,0.3
+2026-12-13_Atlético Madrid_Valencia,🇪🇸 LaLiga,13/12 08:00,Atlético Madrid,Valencia,70.5,18.4,11.1,,Visita,9.8,,8.95,,Local,1.45,Betfair,0.51
+2026-12-13_Deportivo La Coruña_Athletic Bilbao,🇪🇸 LaLiga,13/12 10:15,Deportivo La Coruña,Athletic Bilbao,28.6,27.9,43.5,,Empate,3.65,,1.96,,Visita,2.34,Betfair,0.37
+2026-12-13_Real Sociedad_Getafe,🇪🇸 LaLiga,13/12 12:30,Real Sociedad,Getafe,61.5,22.3,16.2,,Visita,6.4,,3.66,,Local,1.66,Betfair,0.34
+2026-12-13_Real Madrid_CA Osasuna,🇪🇸 LaLiga,13/12 15:00,Real Madrid,CA Osasuna,86.0,8.9,5.1,,Visita,25.0,,27.42,,Local,1.19,Betfair,0.57
+2026-12-14_Espanyol_Celta Vigo,🇪🇸 LaLiga,14/12 15:00,Espanyol,Celta Vigo,36.7,30.4,32.9,,Empate,3.38,,2.7,,Local,2.78,1xBet,0.57
+2026-12-19_Sevilla_Real Racing Club de Santander,🇪🇸 LaLiga,19/12 08:00,Sevilla,Real Racing Club de Santander,62.6,20.2,17.1,,Visita,6.2,,6.3,,Local,1.63,Betfair,0.61
+2026-12-19_Valencia_Espanyol,🇪🇸 LaLiga,19/12 10:15,Valencia,Espanyol,43.3,29.2,27.5,,Empate,3.48,,1.63,,Local,2.36,1xBet,0.33
+2026-12-19_CA Osasuna_Villarreal,🇪🇸 LaLiga,19/12 12:30,CA Osasuna,Villarreal,34.1,26.6,39.3,,Local,2.95,,0.69,,Visita,2.6,1xBet,0.0
+2026-12-13_Arsenal_Bournemouth,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 09:00,Arsenal,Bournemouth,59.2,23.3,17.5,,Visita,6.0,,5.13,,Local,1.72,Betfair,0.51
+2026-12-13_Brighton and Hove Albion_Everton,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 09:00,Brighton and Hove Albion,Everton,56.2,23.6,20.3,,Visita,5.1,,3.28,,Local,1.82,Betfair,0.4
+2026-12-13_Sunderland_Nottingham Forest,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 09:00,Sunderland,Nottingham Forest,24.7,30.8,44.5,,Visita,2.45,,9.01,,Visita,2.29,BetAnything,3.11
+2026-12-13_Coventry City_Aston Villa,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 11:30,Coventry City,Aston Villa,24.4,27.9,47.7,,Empate,3.7,,3.29,,Visita,2.14,Betfair,0.61
+2026-12-13_Crystal Palace_Manchester United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,13/12 14:00,Crystal Palace,Manchester United,31.0,24.9,44.1,,Local,3.3,,2.25,,Visita,2.31,Betfair,0.49
+2026-12-14_Hull City_Tottenham Hotspur,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,14/12 15:00,Hull City,Tottenham Hotspur,21.4,25.7,52.9,,Local,4.75,,1.65,,Visita,1.93,Coolbet,0.22
+2026-12-19_Brentford_Newcastle United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,19/12 07:30,Brentford,Newcastle United,50.5,24.0,25.5,,Visita,4.0,,2.03,,Local,2.02,Unibet (NL),0.34
+2026-12-19_Bournemouth_Coventry City,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,19/12 10:00,Bournemouth,Coventry City,65.4,20.6,14.0,,Visita,7.5,,5.12,,Local,1.56,Unibet (NL),0.39
+2026-12-19_Leeds United_Fulham,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,19/12 10:00,Leeds United,Fulham,52.9,25.1,22.0,,Visita,4.7,,3.39,,Local,1.93,Betfair,0.46
+2026-12-19_Manchester City_Hull City,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,19/12 10:00,Manchester City,Hull City,79.2,12.5,8.3,,Visita,14.1,,17.73,,Local,1.29,1xBet,0.68
+2026-12-19_Liverpool_Tottenham Hotspur,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,19/12 12:30,Liverpool,Tottenham Hotspur,52.2,23.0,24.7,,Visita,4.32,,6.84,,Local,1.95,1xBet,1.03
