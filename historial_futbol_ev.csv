@@ -154,13 +154,13 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2026-12-19_Liverpool_Tottenham Hotspur,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,19/12 12:30,Liverpool,Tottenham Hotspur,52.2,23.0,24.7,,Visita,4.32,,6.84,,Local,1.95,1xBet,1.03
 2026-12-13_Real Madrid_CA Osasuna,🇪🇸 LaLiga,13/12 15:00,Real Madrid,CA Osasuna,86.5,8.8,4.6,,Visita,25.0,,16.06,,Local,1.18,Betfair,0.33
 2026-12-14_Espanyol_Celta Vigo,🇪🇸 LaLiga,14/12 15:00,Espanyol,Celta Vigo,36.9,31.1,32.0,,Empate,3.3,,2.73,,Local,2.76,Unibet (NL),0.59
-2026-12-19_Sevilla_Real Racing Club de Santander,🇪🇸 LaLiga,19/12 08:00,Sevilla,Real Racing Club de Santander,62.8,20.0,17.2,,Visita,6.21,,6.99,,Local,1.62,1xBet,0.67
-2026-12-19_Valencia_Espanyol,🇪🇸 LaLiga,19/12 10:15,Valencia,Espanyol,45.8,27.9,26.3,,Local,2.27,,3.88,,Local,2.23,1xBet,1.53
-2026-12-19_CA Osasuna_Villarreal,🇪🇸 LaLiga,19/12 12:30,CA Osasuna,Villarreal,32.6,26.3,41.1,,Local,3.15,,2.77,,Visita,2.48,Betfair,0.64
-2026-12-19_Barcelona_Real Sociedad,🇪🇸 LaLiga,19/12 15:00,Barcelona,Real Sociedad,85.5,9.1,5.4,,Visita,20.0,,8.76,,Local,1.19,Nordic Bet,0.23
-2026-12-20_Rayo Vallecano_Málaga,🇪🇸 LaLiga,20/12 08:00,Rayo Vallecano,Málaga,57.7,23.0,19.2,,Visita,5.5,,5.64,,Local,1.77,Unibet (SE),0.63
-2026-12-20_Celta Vigo_Atlético Madrid,🇪🇸 LaLiga,20/12 10:15,Celta Vigo,Atlético Madrid,22.9,27.0,50.1,,Empate,3.71,,0.25,,Visita,2.04,1xBet,0.0
-2026-12-20_Alavés_Elche CF,🇪🇸 LaLiga,20/12 12:30,Alavés,Elche CF,54.5,25.9,19.6,,Empate,3.94,,1.93,,Local,1.87,1xBet,0.33
-2026-12-20_Getafe_Levante,🇪🇸 LaLiga,20/12 12:30,Getafe,Levante,39.3,30.5,30.2,,Empate,3.38,,2.99,,Local,2.6,1xBet,0.63
-2026-12-20_Deportivo La Coruña_Real Madrid,🇪🇸 LaLiga,20/12 15:00,Deportivo La Coruña,Real Madrid,10.3,15.4,74.4,,Empate,6.8,,4.48,,Visita,1.37,Matchbook,0.39
-2026-12-21_Athletic Bilbao_Real Betis,🇪🇸 LaLiga,21/12 15:00,Athletic Bilbao,Real Betis,47.6,25.2,27.3,,Local,2.16,,2.78,,Local,2.14,1xBet,1.2
+2026-12-19_Sevilla_Real Racing Club de Santander,🇪🇸 LaLiga,19/12 08:00,Sevilla,Real Racing Club de Santander,62.0,20.0,18.0,,Visita,6.1,,9.85,,Local,1.65,Unibet (NL),0.97
+2026-12-19_Valencia_Espanyol,🇪🇸 LaLiga,19/12 10:15,Valencia,Espanyol,45.1,28.1,26.8,,Local,2.27,,2.43,,Local,2.26,1xBet,0.96
+2026-12-19_CA Osasuna_Villarreal,🇪🇸 LaLiga,19/12 12:30,CA Osasuna,Villarreal,30.8,26.6,42.6,,Visita,2.37,,0.89,,Visita,2.4,1xBet,0.0
+2026-12-19_Barcelona_Real Sociedad,🇪🇸 LaLiga,19/12 15:00,Barcelona,Real Sociedad,86.1,8.6,5.3,,Empate,13.5,,16.64,,Local,1.19,Betfair,0.67
+2026-12-20_Rayo Vallecano_Málaga,🇪🇸 LaLiga,20/12 08:00,Rayo Vallecano,Málaga,61.0,21.6,17.4,,Visita,5.9,,2.6,,Local,1.67,Betfair,0.27
+2026-12-20_Celta Vigo_Atlético Madrid,🇪🇸 LaLiga,20/12 10:15,Celta Vigo,Atlético Madrid,22.7,26.9,50.4,,Empate,3.71,,-0.2,,Visita,2.03,1xBet,0.0
+2026-12-20_Alavés_Elche CF,🇪🇸 LaLiga,20/12 12:30,Alavés,Elche CF,52.8,26.9,20.3,,Empate,3.94,,5.96,,Local,1.93,1xBet,1.01
+2026-12-20_Getafe_Levante,🇪🇸 LaLiga,20/12 12:30,Getafe,Levante,39.0,30.7,30.4,,Empate,3.38,,3.68,,Local,2.62,1xBet,0.77
+2026-12-20_Deportivo La Coruña_Real Madrid,🇪🇸 LaLiga,20/12 15:00,Deportivo La Coruña,Real Madrid,10.2,15.5,74.3,,Empate,6.8,,5.14,,Visita,1.37,Betfair,0.44
+2026-12-21_Athletic Bilbao_Real Betis,🇪🇸 LaLiga,21/12 15:00,Athletic Bilbao,Real Betis,47.6,25.2,27.2,,Local,2.16,,2.79,,Local,2.14,1xBet,1.2
