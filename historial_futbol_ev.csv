@@ -169,13 +169,16 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2026-12-20_Arsenal_Manchester United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,20/12 11:30,Arsenal,Manchester United,69.9,17.7,12.4,,Empate,5.9,,4.72,,Local,1.46,Betfair,0.48
 2026-12-21_Athletic Bilbao_Real Betis,🇪🇸 LaLiga,21/12 15:00,Athletic Bilbao,Real Betis,50.8,24.1,25.1,,Local,1.98,,0.51,,Local,2.01,1xBet,0.0
 2026-12-21_Chelsea_Aston Villa,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,21/12 15:00,Chelsea,Aston Villa,47.1,25.3,27.6,,Visita,3.75,,3.45,,Local,2.16,Unibet (NL),0.63
-2026-12-26_Aston Villa_Leeds United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 07:30,Aston Villa,Leeds United,43.9,27.2,28.9,,Visita,3.55,,2.46,,Local,2.32,Matchbook,0.48
-2026-12-26_Tottenham Hotspur_Bournemouth,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Tottenham Hotspur,Bournemouth,43.5,26.4,30.1,,Visita,3.35,,0.8,,Local,2.35,Betfair,0.0
-2026-12-26_Ipswich Town_Brentford,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Ipswich Town,Brentford,20.9,22.5,56.6,,Local,5.0,,4.54,,Visita,1.8,Betfair,0.57
-2026-12-26_Fulham_Brighton and Hove Albion,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Fulham,Brighton and Hove Albion,23.2,25.6,51.2,,Local,4.4,,2.12,,Visita,1.99,Betfair,0.31
-2026-12-26_Everton_Sunderland,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Everton,Sunderland,51.4,27.8,20.9,,Empate,3.7,,2.74,,Local,1.99,Unibet (SE),0.51
-2026-12-26_Hull City_Liverpool,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 12:30,Hull City,Liverpool,15.7,20.9,63.4,,Visita,1.61,,2.07,,Visita,1.61,GTbets,1.7
-2026-12-26_Newcastle United_Manchester City,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 15:00,Newcastle United,Manchester City,24.8,23.0,52.2,,Visita,1.92,,0.18,,Visita,1.95,1xBet,0.0
-2026-12-27_Coventry City_Chelsea,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 09:00,Coventry City,Chelsea,20.1,21.1,58.8,,Local,5.1,,2.68,,Visita,1.73,Nordic Bet,0.33
-2026-12-27_Manchester United_Nottingham Forest,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 11:30,Manchester United,Nottingham Forest,45.3,25.1,29.6,,Visita,3.45,,2.24,,Local,2.25,Matchbook,0.46
-2026-12-27_Crystal Palace_Arsenal,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 14:00,Crystal Palace,Arsenal,13.9,19.1,66.9,,Local,7.6,,5.98,,Visita,1.52,Betfair,0.45
+2026-12-26_Aston Villa_Leeds United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 07:30,Aston Villa,Leeds United,43.8,27.2,29.0,,Visita,3.55,,2.96,,Local,2.33,Betfair,0.58
+2026-12-26_Tottenham Hotspur_Bournemouth,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Tottenham Hotspur,Bournemouth,42.5,27.2,30.3,,Empate,3.8,,3.36,,Local,2.4,Unibet (NL),0.6
+2026-12-26_Ipswich Town_Brentford,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Ipswich Town,Brentford,20.5,22.2,57.3,,Local,5.2,,6.81,,Visita,1.78,Betfair,0.81
+2026-12-26_Fulham_Brighton and Hove Albion,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Fulham,Brighton and Hove Albion,23.4,26.0,50.5,,Local,4.3,,0.8,,Visita,2.02,Betfair,0.0
+2026-12-26_Everton_Sunderland,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 10:00,Everton,Sunderland,51.9,27.4,20.7,,Visita,4.9,,1.51,,Local,1.96,Unibet (SE),0.19
+2026-12-26_Hull City_Liverpool,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 12:30,Hull City,Liverpool,16.1,20.7,63.2,,Local,6.5,,4.64,,Visita,1.61,Unibet (NL),0.42
+2026-12-26_Newcastle United_Manchester City,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,26/12 15:00,Newcastle United,Manchester City,25.1,23.0,51.9,,Local,4.1,,2.91,,Visita,1.97,Betfair,0.47
+2026-12-27_Coventry City_Chelsea,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 09:00,Coventry City,Chelsea,20.2,21.2,58.6,,Local,5.1,,2.96,,Visita,1.74,Nordic Bet,0.36
+2026-12-27_Manchester United_Nottingham Forest,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 11:30,Manchester United,Nottingham Forest,45.8,24.9,29.3,,Visita,3.45,,0.95,,Local,2.23,Betfair,0.0
+2026-12-27_Crystal Palace_Arsenal,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 14:00,Crystal Palace,Arsenal,14.0,19.6,66.4,,Local,8.0,,11.98,,Visita,1.54,Betfair,0.86
+2026-12-29_Tottenham Hotspur_Brighton and Hove Albion,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,29/12 14:30,Tottenham Hotspur,Brighton and Hove Albion,37.0,27.6,35.3,,Empate,3.7,,2.28,,Local,2.75,Unibet (NL),0.42
+2026-12-29_Hull City_Leeds United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,29/12 14:30,Hull City,Leeds United,19.1,25.8,55.1,,Local,5.3,,1.28,,Visita,1.85,Betfair,0.0
+2026-12-29_Everton_Manchester City,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,29/12 15:15,Everton,Manchester City,20.3,22.9,56.8,,Local,5.08,,3.08,,Visita,1.8,1xBet,0.38
