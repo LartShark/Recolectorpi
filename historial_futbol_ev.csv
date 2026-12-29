@@ -179,15 +179,6 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2026-12-27_Coventry City_Chelsea,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 09:00,Coventry City,Chelsea,18.7,22.8,58.5,,Local,5.5,,2.91,,Visita,1.74,Unibet (NL),0.32
 2026-12-27_Manchester United_Nottingham Forest,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 11:30,Manchester United,Nottingham Forest,45.5,26.6,27.9,,Empate,3.8,,0.95,,Local,2.24,Betfair,0.0
 2026-12-27_Crystal Palace_Arsenal,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,27/12 14:00,Crystal Palace,Arsenal,11.2,19.6,69.2,,Empate,5.3,,3.83,,Visita,1.47,Betfair,0.45
-2027-01-02_Rayo Vallecano_Atlético Madrid,🇪🇸 LaLiga,02/01 08:00,Rayo Vallecano,Atlético Madrid,20.1,24.4,55.5,,Visita,1.82,,0.94,,Visita,1.84,1xBet,0.0
-2027-01-02_Levante_Valencia,🇪🇸 LaLiga,02/01 10:15,Levante,Valencia,37.4,28.4,34.2,,Local,2.68,,0.11,,Local,2.73,Betfair,0.0
-2027-01-02_Real Sociedad_CA Osasuna,🇪🇸 LaLiga,02/01 12:30,Real Sociedad,CA Osasuna,57.5,22.6,19.9,,Visita,5.2,,3.3,,Local,1.77,Betfair,0.39
-2027-01-02_Espanyol_Barcelona,🇪🇸 LaLiga,02/01 15:00,Espanyol,Barcelona,6.8,12.4,80.8,,Empate,8.8,,8.81,,Visita,1.26,Betfair,0.56
-2027-01-03_Villarreal_Sevilla,🇪🇸 LaLiga,03/01 08:00,Villarreal,Sevilla,49.6,24.5,25.9,,Local,2.02,,0.19,,Local,2.06,1xBet,0.0
-2027-01-03_Real Madrid_Getafe,🇪🇸 LaLiga,03/01 10:15,Real Madrid,Getafe,87.7,8.0,4.3,,Visita,28.0,,20.16,,Local,1.16,1xBet,0.37
-2027-01-03_Real Racing Club de Santander_Athletic Bilbao,🇪🇸 LaLiga,03/01 12:30,Real Racing Club de Santander,Athletic Bilbao,23.3,22.1,54.6,,Local,4.4,,2.6,,Visita,1.87,Betfair,0.38
-2027-01-03_Málaga_Elche CF,🇪🇸 LaLiga,03/01 12:30,Málaga,Elche CF,37.3,26.9,35.8,,Local,2.7,,0.75,,Local,2.73,Betfair,0.0
-2027-01-03_Celta Vigo_Deportivo La Coruña,🇪🇸 LaLiga,03/01 15:00,Celta Vigo,Deportivo La Coruña,49.8,26.3,24.0,,Visita,4.5,,7.8,,Local,2.05,Unibet (NL),1.11
 2026-12-29_Tottenham Hotspur_Brighton and Hove Albion,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,29/12 14:30,Tottenham Hotspur,Brighton and Hove Albion,33.6,28.7,37.7,,Local,3.0,,0.71,,Visita,2.7,Betfair,0.0
 2026-12-29_Hull City_Leeds United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,29/12 14:30,Hull City,Leeds United,21.3,26.9,51.9,,Local,5.0,,6.3,,Visita,1.97,Betfair,0.79
 2026-12-29_Everton_Manchester City,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,29/12 15:15,Everton,Manchester City,18.9,22.4,58.8,,Local,5.6,,5.58,,Visita,1.74,Betfair,0.61
@@ -208,3 +199,13 @@ partido_id,liga,fecha_hora_peru,local,visita,prob_L_%,prob_E_%,prob_V_%,pronosti
 2027-01-02_Bournemouth_Aston Villa,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,02/01 12:30,Bournemouth,Aston Villa,43.7,25.4,31.0,,Local,2.36,,3.05,,Local,2.34,Matchbook,1.12
 2027-01-03_Chelsea_Newcastle United,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,03/01 09:00,Chelsea,Newcastle United,52.4,23.8,23.8,,Local,1.92,,0.57,,Local,1.95,1xBet,0.0
 2027-01-03_Manchester City_Tottenham Hotspur,🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League,03/01 11:30,Manchester City,Tottenham Hotspur,58.8,20.8,20.4,,Visita,5.2,,5.91,,Local,1.73,Unibet (SE),0.7
+2027-01-02_Rayo Vallecano_Atlético Madrid,🇪🇸 LaLiga,02/01 08:00,Rayo Vallecano,Atlético Madrid,20.1,23.9,56.0,,Visita,1.82,,1.86,,Visita,1.82,1xBet,1.14
+2027-01-02_Levante_Valencia,🇪🇸 LaLiga,02/01 10:15,Levante,Valencia,37.3,28.6,34.1,,Empate,3.5,,0.08,,Local,2.74,Unibet (NL),0.0
+2027-01-02_Real Sociedad_CA Osasuna,🇪🇸 LaLiga,02/01 12:30,Real Sociedad,CA Osasuna,59.6,21.6,18.7,,Local,1.69,,0.78,,Local,1.71,1xBet,0.0
+2027-01-02_Espanyol_Barcelona,🇪🇸 LaLiga,02/01 15:00,Espanyol,Barcelona,6.6,12.0,81.4,,Empate,9.0,,7.99,,Visita,1.25,Matchbook,0.5
+2027-01-03_Villarreal_Sevilla,🇪🇸 LaLiga,03/01 08:00,Villarreal,Sevilla,50.5,24.6,24.9,,Local,2.02,,1.92,,Local,2.02,1xBet,0.94
+2027-01-03_Real Madrid_Getafe,🇪🇸 LaLiga,03/01 10:15,Real Madrid,Getafe,88.6,7.6,3.9,,Visita,29.0,,11.77,,Local,1.15,Unibet (NL),0.21
+2027-01-03_Real Racing Club de Santander_Athletic Bilbao,🇪🇸 LaLiga,03/01 12:30,Real Racing Club de Santander,Athletic Bilbao,23.0,22.0,55.0,,Local,4.4,,1.17,,Visita,1.85,Unibet (NL),0.0
+2027-01-03_Málaga_Elche CF,🇪🇸 LaLiga,03/01 12:30,Málaga,Elche CF,37.6,26.6,35.8,,Local,2.68,,0.77,,Local,2.71,Matchbook,0.0
+2027-01-03_Celta Vigo_Deportivo La Coruña,🇪🇸 LaLiga,03/01 15:00,Celta Vigo,Deportivo La Coruña,50.1,26.3,23.6,,Visita,4.45,,5.09,,Local,2.04,1xBet,0.74
+2027-01-04_Real Betis_Alavés,🇪🇸 LaLiga,04/01 15:00,Real Betis,Alavés,57.1,23.0,20.0,,Local,1.76,,0.46,,Local,1.79,Unibet (SE),0.0
